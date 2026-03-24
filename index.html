@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas Fleet Services</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+ <header class="navbar">
+  <div class="container navbar-inner">
+    <div class="nav-left" onclick="scrollToSection('home')">
+      <div class="logo-badge">AF</div>
+      <div class="brand">Atlas Fleet Services</div>
+    </div>
+
+    <nav class="nav-center">
+      <a onclick="scrollToSection('services')">Services</a>
+      <a onclick="scrollToSection('about')">Why Us</a>
+      <a onclick="scrollToSection('location')">Location</a>
+    </nav>
+
+    <div class="nav-right">
+      <a class="call-btn" href="tel:+15095550123">Call: (509) 555-0123</a>
+    </div>
+  </div>
+</header>
+
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <div class="eyebrow">
+          <span class="green-dot"></span>
+          <span>Spokane, WA • Service Available</span>
+        </div>
+
+        <h1>
+          Truck &amp; Trailer Repair —
+          <span class="accent">Fast &amp; Reliable Service</span>
+        </h1>
+
+        <p>
+          Shop repair and roadside service. We get you back on the road quickly
+          during business hours.
+        </p>
+
+        <div class="trust-row">
+          <div class="avatars">
+            <div class="avatar"></div>
+            <div class="avatar"></div>
+            <div class="avatar"></div>
+            <div class="avatar"></div>
+          </div>
+
+          <div class="trust-text">
+            <strong>Trusted by Spokane Fleets</strong>
+            <span>Over 500+ repairs completed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="callback-card">
+        <h3>Get a Call Back</h3>
+
+        <div class="field">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="(509) 555-0123" />
+          <div class="divider"></div>
+        </div>
+
+        <div class="field">
+          <label>Describe the Issue (Optional)</label>
+          <textarea placeholder="Brakes, engine, electrical..."></textarea>
+          <div class="divider"></div>
+        </div>
+
+        <button class="btn-primary">Call Me Now →</button>
+        <div class="card-note">
+          We’ll call you back shortly during business hours (8AM–5PM)
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="info-strip">
+    <div class="info-strip-inner">
+      <div class="info-item">
+        <div class="info-icon clock-icon"></div>
+        <div class="info-text">
+          <span class="info-label">working hours</span>
+          <p>Monday–Friday 8AM–5PM</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon service-icon"></div>
+        <div class="info-text">
+          <span class="info-label">availability</span>
+          <p>Shop and roadside service available</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon location-icon"></div>
+        <div class="info-text">
+          <span class="info-label">location</span>
+          <p>Visit our shop or we come to you</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="services" class="block">
+    <div class="container">
+      <div class="section-head">
+        <h2>Our Services</h2>
+        <p>
+          Comprehensive truck and trailer repair solutions delivered with speed and precision.
+        </p>
+      </div>
+
+      <div class="services-wrapper">
+        <button class="arrow left" onclick="moveSlide(-1)">&#10094;</button>
+
+        <div class="services-viewport">
+          <div class="services-track" id="track">
+
+            <div class="service-card">
+              <h3>A/C Service</h3>
+              <p>A/C not cooling? We check refrigerant, pressure, and components, then refill and fix any leaks to keep your ride comfortable.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Air Brake Repair</h3>
+              <p>Complete air brake diagnostics and repair. We inspect compressors, valves, pads, and ensure your braking system is safe and reliable.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Air System Repair</h3>
+              <p>We repair full air systems including compressors, dryers, and tanks to keep your truck operating safely.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Trailer Repair</h3>
+              <p>Complete trailer service including brakes, axles, lights, and couplers for safe hauling.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Cooling System Repair</h3>
+              <p>Radiators, water pumps, thermostats — we fix overheating issues and protect your engine.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>DEF / DPF Repair</h3>
+              <p>Full DEF &amp; DPF service including diagnostics, cleaning, and regeneration to keep your truck compliant and efficient.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Electrical Repair</h3>
+              <p>Battery, starter, alternator, wiring — we diagnose and fix all electrical issues.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Electronic Systems</h3>
+              <p>Sensors, modules, and onboard computers — we keep your truck’s electronics running properly.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Engine Repair</h3>
+              <p>Complete engine diagnostics and repair to restore power and performance.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Fuel System Repair</h3>
+              <p>Fuel pumps, injectors, filters — we fix fuel delivery issues and improve efficiency.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Heating System Repair</h3>
+              <p>Stay warm and safe — we repair heaters and defrost systems.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Suspension Repair</h3>
+              <p>Shocks, springs, and components — smoother ride and better control.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Tire Service</h3>
+              <p>Flat repair, replacement, balancing, and rotation — fast and reliable service.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Transmission Repair</h3>
+              <p>We fix slipping, grinding, and leaking transmissions to keep your truck moving.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Turbo Replacement</h3>
+              <p>Restore power and efficiency with professional turbo replacement.</p>
+            </div>
+
+            <div class="service-card">
+              <h3>Windshield Replacement</h3>
+              <p>Fast and safe windshield replacement using high-quality glass.</p>
+            </div>
+
+          </div>
+        </div>
+
+        <button class="arrow right" onclick="moveSlide(1)">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+<section class="why-choose block" id="about">
+  <div class="container why-choose-grid">
+
+    <div class="why-choose-image-wrap">
+      <img src="images/truck.png" alt="Truck" class="why-choose-image" />
+      <div class="experience-badge">
+        <strong>10+</strong>
+        <span>Years of Experience</span>
+      </div>
+    </div>
+
+    <div class="why-choose-content">
+      <h2>Why Choose Us</h2>
+
+      <div class="why-item">
+        <div class="why-icon">⚡</div>
+        <div>
+          <h3>Fast Response</h3>
+          <p>Quick dispatch during working hours to minimize your downtime.</p>
+        </div>
+      </div>
+
+      <div class="why-item">
+        <div class="why-icon">🛡</div>
+        <div>
+          <h3>Experienced Mechanics</h3>
+          <p>Expert team specializing in heavy-duty truck and trailer repairs.</p>
+        </div>
+      </div>
+
+      <div class="why-item">
+        <div class="why-icon">📍</div>
+        <div>
+          <h3>Reliable Shop Location</h3>
+          <p>Full-service garage in Spokane for all your major repair needs.</p>
+        </div>
+      </div>
+
+      <div class="why-item">
+        <div class="why-icon">💲</div>
+        <div>
+          <h3>Fair & Honest Pricing</h3>
+          <p>Transparent estimates and competitive rates you can trust.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <section class="repair-cta">
+  <div class="container repair-cta-inner">
+    <div class="repair-cta-content">
+      <h2>Need Truck Repair?</h2>
+      <p>
+        Leave your number and we’ll call you back as soon as possible during business hours.
+      </p>
+
+      <div class="repair-cta-form">
+        <input type="tel" placeholder="Phone Number" />
+        <button>Get a Call</button>
+      </div>
+
+      <span class="repair-cta-note">
+        Quick response during business hours (8AM–5PM)
+      </span>
+    </div>
+
+</section>
+
+<section id="location" class="location-new block">
+  <div class="container location-grid-new">
+
+    <div class="location-info">
+      <h2>Visit Our Shop</h2>
+
+      <div class="location-line">
+        <span class="icon">📍</span>
+        <div>
+          <strong>1234 N Industrial Way</strong>
+          <p>Spokane, WA 99201</p>
+        </div>
+      </div>
+
+      <div class="location-line">
+        <span class="icon">📞</span>
+        <div>
+          <strong>(509) 555-0123</strong>
+        </div>
+      </div>
+
+      <p class="location-description">
+        Serving Spokane, WA and surrounding areas with reliable shop repairs and roadside assistance.
+      </p>
+    </div>
+
+    <div class="location-map">
+      <iframe 
+        src="https://maps.google.com/maps?q=Spokane&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        loading="lazy">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <div class="footer-logo-row">
+        <div class="logo-badge">AF</div>
+        <div class="footer-brand-name">ATLASFLEETSERVICES</div>
+      </div>
+
+      <p class="footer-brand-text">
+        Truck & Trailer Repair — Reliable service you can trust in Spokane, WA.
+      </p>
+    </div>
+
+    <div class="footer-nav">
+      <h4>Navigation</h4>
+      <a onclick="scrollToSection('services')">Services</a>
+      <a onclick="scrollToSection('about')">Why Choose Us</a>
+      <a onclick="scrollToSection('location')">Location</a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <a href="tel:+15095550123" class="footer-phone">(509) 555-0123</a>
+      <a href="mailto:info@atlasfleetservices.com">info@atlasfleetservices.com</a>
+      <p>Mon–Fri: 8AM–5PM</p>
+    </div>
+
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
